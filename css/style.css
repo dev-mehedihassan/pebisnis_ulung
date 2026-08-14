@@ -458,9 +458,8 @@ h1,h2,h3,h4,h5,h6,p{
   color: #747582;
 }
 
-.service_card.active_card {
+.service_card:hover {
   background: #ffffff;
-  box-shadow: 18.96px 0 33.18px 0 rgba(121, 121, 121, 0.05);
   box-shadow: -18.96px 47.41px 33.18px 0 rgba(121, 121, 121, 0.05);
 }
 /* ====== Services Style End ====== */
